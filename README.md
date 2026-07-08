@@ -1,4 +1,3 @@
-readme_content = """# 📝 Bangladesh Govt IT Job - C Programming Solutions
 
 [![Language](https://img.shields.io/badge/Language-C-00599C?style=flat-square&logo=c)](https://en.wikipedia.org/wiki/C_(programming_language))
 [![Target](https://img.shields.io/badge/Target-Govt%20IT%20Jobs%20BD-Green?style=flat-square)](https://github.com/)
